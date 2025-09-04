@@ -38,7 +38,7 @@
 
 **👨‍💻 AI/ML Engineer @ FPT Software (2018–2020, 2021–2024)**  
 - ✅ Built **AI agents**, **RAG-powered chatbots**, and **GAN-based watermarking models**.  
-- 📊 Designed predictive models (XGBoost/DNN) with **85%+ accuracy**.  
+- 📊 Developed ML/DL solutions across **computer vision, NLP, and predictive modeling**. 
 - 🔄 **Implemented ETL data pipelines on Azure Synapse**, automating large-scale data flow and synchronization.  
 - 🎓 Mentored freshers in **ML/DL training programs**, growing company-wide AI expertise.  
 
@@ -74,6 +74,7 @@ AI-powered full-stack app that helps tourists take better photos:
 
 ## 🌐 Let’s Connect  
 <p align="center">
+  <a href="https://nhienluu.com"><img src="https://img.shields.io/badge/Portfolio-nhienluu.com-0f52de?style=for-the-badge&logo=googlesites&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/nhien-luu-434960173/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:nhienquang94@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/quangnhien"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
